@@ -4,7 +4,7 @@
 
 # Early Momentum Sniper with Tight Exits
 
-A deterministic paper-trading bot for the [Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81) on [make.fun](https://make.fun).
+A deterministic paper-trading bot for the [Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81) on [make.fun](https://make.fun) — bounty page: https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81.
 
 The bot trades 10 SOL of paper money on a live 6-hour replay of pump.fun
 bonding-curve events, ranked by net PnL. It buys a new curve as soon as it
